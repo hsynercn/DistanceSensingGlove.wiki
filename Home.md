@@ -6,4 +6,4 @@ Device transfers the distance information to user by changing the vibration inte
 Attention:This is a poorly tested prototype device.
 
 [Test1](https://www.youtube.com/edit?o=U&video_id=JeSxJKtVPUc)
-[Test2](https://www.youtube.com/edit?o=U&video_id=OgBKlKTL4fs)
+[Test2](https://www.youtube.com/watch?v=JeSxJKtVPUc)
